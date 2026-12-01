@@ -23,6 +23,23 @@ export function isHttpUrl(value: string): boolean {
   }
 }
 
+export function publicLinkLabel(value: string): string {
+  let url: URL;
+  try {
+    url = new URL(value);
+  } catch {
+    return "Link";
+  }
+  const host = url.hostname.replace(/^www\./i, "").toLowerCase();
+  if (host === "docs.google.com" || host === "drive.google.com") return "Document";
+  if (host === "github.com") {
+    const parts = url.pathname.split("/").filter(Boolean);
+    if (parts.length >= 2) return "Repository";
+    if (parts.length === 1) return "GitHub";
+  }
+  return "Link";
+}
+
 const REPOSITORY_REQUIRED = "REPOSITORY_REQUIRED";
 
 export function repositoryUrlError(

@@ -15,6 +15,7 @@ import {
 import { useApiClient } from "@/lib/api";
 import { formatNearnReward, nearnListingHref } from "@/lib/nearn";
 import { publicProjectQueryOptions, publicSettingsQueryOptions } from "@/lib/queries";
+import { publicLinkLabel } from "@/lib/url";
 
 export const Route = createFileRoute("/_public/work/$slug")({
   loader: async ({ context, params }) => {
@@ -83,7 +84,7 @@ function PublicProjectPage() {
             {project.repository && (
               <Button asChild variant="outline">
                 <a href={project.repository} target="_blank" rel="noopener noreferrer">
-                  Repository
+                  {publicLinkLabel(project.repository)}
                   <ArrowUpRightIcon data-icon="inline-end" aria-hidden />
                 </a>
               </Button>
