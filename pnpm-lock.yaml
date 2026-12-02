@@ -7374,8 +7374,8 @@ packages:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
     engines: {node: '>=6'}
 
-  tar@7.5.22:
-    resolution: {integrity: sha512-MFO/QzvtAOmJbkhOaCTvbGcFN9L9b+JunIsDwaKljSOdcLMea3NJ1k9Usz/rjdfSXTq4dfzfeS7W4p4YOAAHeA==}
+  tar@7.5.24:
+    resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
   term-size@2.2.1:
@@ -12317,7 +12317,7 @@ snapshots:
       pg: 8.23.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      tar: 7.5.22
+      tar: 7.5.24
       yaml: 2.9.1
       zod: 4.6.7
     optionalDependencies:
@@ -12387,7 +12387,7 @@ snapshots:
       pg: 8.23.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      tar: 7.5.22
+      tar: 7.5.24
       yaml: 2.9.1
       zod: 4.6.7
     optionalDependencies:
@@ -13544,7 +13544,7 @@ snapshots:
       '@scure/bip32': 2.4.0
       '@scure/bip39': 2.4.0
       '@zorsh/zorsh': 0.4.0
-      tar: 7.5.22
+      tar: 7.5.24
       zod: 4.6.7
     optionalDependencies:
       '@hot-labs/near-connect': https://codeload.github.com/elliotBraem/near-connect/tar.gz/83355f19408cd98c03b9fa823f9e52cd03929418
@@ -13559,7 +13559,7 @@ snapshots:
       '@scure/bip32': 2.4.0
       '@scure/bip39': 2.4.0
       '@zorsh/zorsh': 0.5.2
-      tar: 7.5.22
+      tar: 7.5.24
       zod: 4.6.7
     optionalDependencies:
       '@hot-labs/near-connect': 0.11.2
@@ -13574,7 +13574,7 @@ snapshots:
       '@scure/bip32': 2.4.0
       '@scure/bip39': 2.4.0
       '@zorsh/zorsh': 0.5.2
-      tar: 7.5.22
+      tar: 7.5.24
       zod: 4.6.7
     optionalDependencies:
       '@hot-labs/near-connect': https://codeload.github.com/elliotBraem/near-connect/tar.gz/83355f19408cd98c03b9fa823f9e52cd03929418
@@ -14570,7 +14570,7 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  tar@7.5.22:
+  tar@7.5.24:
     dependencies:
       '@isaacs/fs-minipass': 4.0.1
       chownr: 3.0.0
